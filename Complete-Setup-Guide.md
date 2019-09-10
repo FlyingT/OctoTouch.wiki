@@ -79,10 +79,14 @@ Everything should work now!
 I printed these two for my Ender and Prusa MK3s, should should find a fitting case for your printer on Thingiverse too  
   
 ![Ender 3 Touchscreen Case & Holder for Raspberry Pi](https://cdn.thingiverse.com/renders/c3/2f/d4/d7/0b/beaa338e0044ea0f907d3f66d73fd953_preview_featured.JPG)  
-https://www.thingiverse.com/thing:3115793
+[Ender 3 Touchscreen Case & Holder for Raspberry Pi](https://www.thingiverse.com/thing:3115793)
   
 
 ***
 
 ![3.5" Touch Screen Mod for Prusa Mk2/2s/3/3s](https://cdn.thingiverse.com/renders/9c/57/de/94/17/223bcbb9114e515801e0c0891f5679e1_preview_featured.jpg)  
-https://www.thingiverse.com/thing:3372513 (there is a Guide to use Touch-TFT instead of TouchUI too)
+[3.5" Touch Screen Mod for Prusa Mk2/2s/3/3s](https://www.thingiverse.com/thing:3372513) (there is a Guide to use Touch-TFT instead of TouchUI too)  
+  
+***
+![](https://cdn.thingiverse.com/renders/56/ae/64/a0/7a/5badc2eeac40e998022db8454d6106c9_preview_featured.JPG)
+[Anet A8 Electronics Enclosure](https://www.thingiverse.com/thing:2748195)
