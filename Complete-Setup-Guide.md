@@ -11,7 +11,7 @@ https://github.com/guysoft/OctoPi
 
 5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”. Run sudo `raspi-config`. 
 
-If you can connect to your Pi with WiFi, check here: Troubleshooting
+If you can't connect to your Pi with WiFi, check here: Troubleshooting
 
 Once that is open:
 Change the password via “Change User Password”
