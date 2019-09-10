@@ -76,7 +76,7 @@ Everything should work now!
 
 ## 4 - Printing a case
   
-I printed these two for my Ender and Prusa MK3s  
+I printed these two for my Ender and Prusa MK3s, should should find a fitting case for your printer on Thingiverse too  
   
 ![Ender 3 Touchscreen Case & Holder for Raspberry Pi](https://cdn.thingiverse.com/renders/c3/2f/d4/d7/0b/beaa338e0044ea0f907d3f66d73fd953_preview_featured.JPG)  
 https://www.thingiverse.com/thing:3115793
