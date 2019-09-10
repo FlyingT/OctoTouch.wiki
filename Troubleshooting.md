@@ -1,10 +1,15 @@
 *pew pew*
 
 # I cannot connect to my Pi via PuTTY with SSH
+First, check in your router under connected devices if the Pi shows up or attach an HDMI monitor, it will display the IP address on screen. Try to use the IP address in PuTTY instead octopi.local to connect.  
+  
+If it doens't, connect the PI via LAN cable and use PuTTY to connect.  
+Run `sudo raspi-config` > Network Options and set your WiFi again. 
 
 ***
 
 # I cannot connect to OctoPrint with my browser
+Try to use the IP address instead of octopi.local
 
 ***
 
