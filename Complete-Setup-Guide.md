@@ -1,3 +1,11 @@
+### What you need:
+* Raspberry Pi 3B or 3B+
+* 5V Micro USB Power Supply, 3A should be more than enough
+* Touchscreen for Raspberry Pi, 3,5" should be the best fit for most printers
+* USB cable to connect to the USB port of your printer, buy accordingly
+* A 3D Printer that is [supported by OctoPrint](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)  
+  
+   
 ## 1 - OctoPrint Setup
 Based on: [OctoPi - How to Use it](https://github.com/guysoft/OctoPi)
 
