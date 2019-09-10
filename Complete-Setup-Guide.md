@@ -9,7 +9,7 @@ Compiled from: https://github.com/guysoft/OctoPi
 
 4. Boot the Pi from the SD card
 
-5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”. Run sudo `raspi-config`. 
+5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”.  Run sudo `raspi-config` 
 
 If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting)
 
@@ -21,4 +21,16 @@ You can navigate in the menus using the arrow keys and Enter. To switch to selec
 
 You do not need to expand the filesystem, current versions of OctoPi do this automatically.
 
-6. Access OctoPrint from your PC through http://octopi.local or http://<your pi's ip address>
+6. Access OctoPrint from your PC through http://octopi.local or http://<your pi's ip address>  
+Just check if its online, we will configure it later!
+
+***
+
+## Installing LCD / Touchscreen Drivers
+Compiled from: https://github.com/goodtft/LCD-show
+
+1. SSH into your Pi using PuTTY again. You can copy they command here wih Ctrl + C and paste them with right-click in the SSH windows to your Pi.
+
+2. Download the repository using `git clone https://github.com/goodtft/LCD-show.git`
+
+3
