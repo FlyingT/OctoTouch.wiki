@@ -71,3 +71,18 @@ Click on the Settings Icon in the upper right corner and scroll down to OctoPrin
 If you get this error "Installing dependencies" see [TouchUI Installing Dependencies -failed](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#touchui-installing-dependencies--failed)
 
 Everything should work now!
+
+***
+
+## 4 - Printing a case
+  
+I printed these two for my Ender and Prusa MK3s  
+  
+![Ender 3 Touchscreen Case & Holder for Raspberry Pi](https://cdn.thingiverse.com/renders/c3/2f/d4/d7/0b/beaa338e0044ea0f907d3f66d73fd953_preview_featured.JPG)  
+https://www.thingiverse.com/thing:3115793
+  
+
+***
+
+![3.5" Touch Screen Mod for Prusa Mk2/2s/3/3s](https://cdn.thingiverse.com/renders/9c/57/de/94/17/223bcbb9114e515801e0c0891f5679e1_preview_featured.jpg)  
+https://www.thingiverse.com/thing:3372513
