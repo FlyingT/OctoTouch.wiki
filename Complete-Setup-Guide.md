@@ -14,9 +14,9 @@ Compiled from: https://github.com/guysoft/OctoPi
 If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting)
 
 Once that is open:
-Change the password via “Change User Password”
-Optionally: Change the configured timezone via “Localization Options” > “Timezone”.
-Optionally: Change the hostname via “Network Options” > “Hostname”. Your OctoPi instance will then no longer be reachable under octopi.local but rather the hostname you chose postfixed with .local, so keep that in mind.
+Change the password via “Change User Password”  
+Optionally: Change the configured timezone via “Localization Options” > “Timezone”.  
+Optionally: Change the hostname via “Network Options” > “Hostname”.  Your OctoPi instance will then no longer be reachable under octopi.local but rather the hostname you chose postfixed with .local, so keep that in mind.
 You can navigate in the menus using the arrow keys and Enter. To switch to selecting the buttons at the bottom use Tab.
 
 You do not need to expand the filesystem, current versions of OctoPi do this automatically.
