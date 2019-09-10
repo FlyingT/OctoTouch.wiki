@@ -9,7 +9,8 @@ Run `sudo raspi-config` > Network Options and set your WiFi again.
 ***
 
 # I cannot connect to OctoPrint with my browser
-Try to use the IP address instead of octopi.local
+Try to use the IP address instead of octopi.local  
+Make sure your computer and Pi are connected to the same network / IP range. 
 
 ***
 
