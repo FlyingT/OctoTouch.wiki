@@ -1,5 +1,5 @@
 ## OctoPrint Setup
-Compiled from: https://github.com/guysoft/OctoPi
+Based on: https://github.com/guysoft/OctoPi
 
 1. Download the newest version of [OctoPi](https://octoprint.org/download/)
 
@@ -21,16 +21,38 @@ You can navigate in the menus using the arrow keys and Enter. To switch to selec
 
 You do not need to expand the filesystem, current versions of OctoPi do this automatically.
 
-6. Access OctoPrint from your PC through http://octopi.local or http://<your pi's ip address>  
-Just check if its online, we will configure it later!
+6. Access OctoPrint from your PC through http://octopi.local or http://<your pi's ip address> and do the initial setup.  
+This might help you for the printer profile: [Known Printer Profiles for OctoPrint](https://community.octoprint.org/t/known-printer-profiles-for-octoprint/3032)  
+If you have an Prusa MK3(s), these are the values Prusa is using themself: [Default Prusa Profile](https://github.com/prusa3d/OctoPi/blob/devel/src/modules/octopi/filesystem/home/pi/.octoprint/printerProfiles/_default.profile)
 
 ***
 
 ## Installing LCD / Touchscreen Drivers
-Compiled from: https://github.com/goodtft/LCD-show
+Based on: https://github.com/goodtft/LCD-show
 
 1. SSH into your Pi using PuTTY again. You can copy they command here wih Ctrl + C and paste them with right-click in the SSH windows to your Pi.
 
 2. Download the repository using `git clone https://github.com/goodtft/LCD-show.git`
 
-3
+3. Change permission using `chmod -R 755 LCD-show` and change to the directory `cd LCD-show/`
+
+**The next command depends on the display you are using with your Pi.** Check the different options [here](https://github.com/goodtft/LCD-show#3step3-according-to-your-lcds-type-excute-the-corresponding-driver)!  
+If you are using any generic 3,5" touchscreen from eBay, AliExpress, Banggood etc. its _3.5” RPi Display(MPI3501)_
+
+4. Install the corresponding driver, for 3,5" GPIO Touchscreens its `sudo ./LCD35-show`
+
+The Pi should reboot itself, if it doesnt use `sudo reboot`
+
+Depending on the way you want to mount your display, you might have to rotate it.
+If you want to use it with you Prusa, the default rotation should be fine.  
+First use `cd LCD-show/`and then sudo `./rotate.sh XX`  
+' XX ' can be changed to 0, 90, 180 and 270, respectively representing rotation angles of 0 degrees, 90 degrees, 180 degrees, 270 degrees
+
+Done!
+
+***
+
+## Installing TouchUI
+Based on: https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup#raspberrypi--touchscreen
+
+1. 
