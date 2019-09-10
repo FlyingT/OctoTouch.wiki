@@ -1,5 +1,5 @@
 ## OctoPrint Setup
-https://github.com/guysoft/OctoPi
+Compiled from: https://github.com/guysoft/OctoPi
 
 1. Download the newest version of [OctoPi](https://octoprint.org/download/)
 
@@ -11,7 +11,7 @@ https://github.com/guysoft/OctoPi
 
 5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”. Run sudo `raspi-config`. 
 
-If you can't connect to your Pi with WiFi, check here: Troubleshooting
+If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting)
 
 Once that is open:
 Change the password via “Change User Password”
