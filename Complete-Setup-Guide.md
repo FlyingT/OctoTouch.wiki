@@ -38,7 +38,8 @@ Based on: [How to install the LCD driver of Raspberry Pi](https://github.com/goo
 
 3. Change permission using `chmod -R 755 LCD-show` and change to the directory `cd LCD-show/`
 
-**The next command depends on the display you are using with your Pi.** Check the different options [here](https://github.com/goodtft/LCD-show#3step3-according-to-your-lcds-type-excute-the-corresponding-driver)!  
+**The next command depends on the display you are using with your Pi.**  
+Check the different options [here](https://github.com/goodtft/LCD-show#3step3-according-to-your-lcds-type-excute-the-corresponding-driver)!  
 If you are using any generic 3,5" touchscreen from eBay, AliExpress, Banggood etc. its _3.5” RPi Display(MPI3501)_
 
 4. Install the corresponding driver, for 3,5" GPIO Touchscreens its `sudo ./LCD35-show`
