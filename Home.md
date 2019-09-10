@@ -1,1 +1,1 @@
-Welcome to the OctoTouch wiki!
+Check the Complete Setup Guide --> https://github.com/FlyingT/OctoTouch/wiki/Complete-Setup-Guide
