@@ -11,7 +11,7 @@ Based on: [OctoPi - How to Use it](https://github.com/guysoft/OctoPi)
 
 5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”.  Run sudo `raspi-config` 
 
-If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting)
+If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#i-cannot-connect-to-my-pi-via-putty-with-ssh)
 
 Once that is open:
 Change the password via “Change User Password”  
@@ -23,7 +23,9 @@ You do not need to expand the filesystem, current versions of OctoPi do this aut
 
 6. Access OctoPrint from your PC through http://octopi.local or http://<your pi's ip address> and do the initial setup.  
 This might help you for the printer profile: [Known Printer Profiles for OctoPrint](https://community.octoprint.org/t/known-printer-profiles-for-octoprint/3032)  
-If you have an Prusa MK3(s), these are the values Prusa is using themself: [Default Prusa Profile](https://github.com/prusa3d/OctoPi/blob/devel/src/modules/octopi/filesystem/home/pi/.octoprint/printerProfiles/_default.profile)
+If you have an Prusa MK3(s), these are the values Prusa is using themself: [Default Prusa Profile](https://github.com/prusa3d/OctoPi/blob/devel/src/modules/octopi/filesystem/home/pi/.octoprint/printerProfiles/_default.profile)  
+  
+If you can't connect to OctoPrint through your browser, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#i-cannot-connect-to-octoprint-with-my-browser)
 
 ***
 
