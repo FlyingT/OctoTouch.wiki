@@ -55,8 +55,9 @@ Done!
 
 ***
 
-## 3 - Installing TouchUI
-Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)
+## 3 - Installing TouchUI (or OctoPrint-TFT)
+Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)  
+If you prefer OctoPrint-TFT over TouchUI, you can check it out [here](https://github.com/darksid3r/OctoPrint-TFT). I havn't tried it so far, sorry!
 
 1. Install the TouchUI Plugin within OctoPrint from the Plugins Manager.  
 Click on the Settings Icon in the upper right corner and scroll down to OctoPrint > Plugin Manager > Get More ..  
