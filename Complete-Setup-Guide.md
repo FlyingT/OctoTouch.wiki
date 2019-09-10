@@ -53,6 +53,18 @@ Done!
 ***
 
 ## Installing TouchUI
-Based on: https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup#raspberrypi--touchscreen
+Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)
 
-1. ---testing what works best ---
+1. Install the TouchUI Plugin within OctoPrint from the Plugins Manager.  
+Click on the Settings Icon in the upper right corner and scroll down to OctoPrint > Plugin Manager > Get More ..  
+... from URL: `https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/master.zip`
+  
+2. Get the TouchUI boot files + install scripts:  
+`git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/`  
+  
+3. Run the install helper:  
+`sudo ~/TouchUI-autostart/helpers/install`  
+  
+If you get this error "Installing dependencies" see [TouchUI Installing Dependencies -failed](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#touchui-installing-dependencies--failed)
+
+Everything should work now!
