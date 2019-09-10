@@ -10,7 +10,7 @@ Based on: [OctoPi - How to Use it](https://github.com/guysoft/OctoPi)
 4. Boot the Pi from the SD card
 
 5. Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and log into your Pi via SSH (it is located at octopi.local or the IP address assigned by your router), default username is “pi”, default password is “raspberry”.  
-Run sudo `raspi-config` 
+Run `sudo raspi-config` 
 
 If you can't connect to your Pi with WiFi, check here: [Troubleshooting](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#i-cannot-connect-to-my-pi-via-putty-with-ssh)
 
