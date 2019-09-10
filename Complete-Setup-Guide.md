@@ -85,4 +85,4 @@ https://www.thingiverse.com/thing:3115793
 ***
 
 ![3.5" Touch Screen Mod for Prusa Mk2/2s/3/3s](https://cdn.thingiverse.com/renders/9c/57/de/94/17/223bcbb9114e515801e0c0891f5679e1_preview_featured.jpg)  
-https://www.thingiverse.com/thing:3372513
+https://www.thingiverse.com/thing:3372513 (there is a Guide to use Touch-TFT instead of TouchUI too)
