@@ -1,5 +1,5 @@
 ## OctoPrint Setup
-Based on: https://github.com/guysoft/OctoPi
+Based on: [OctoPi - How to Use it](https://github.com/guysoft/OctoPi)
 
 1. Download the newest version of [OctoPi](https://octoprint.org/download/)
 
@@ -28,7 +28,7 @@ If you have an Prusa MK3(s), these are the values Prusa is using themself: [Defa
 ***
 
 ## Installing LCD / Touchscreen Drivers
-Based on: https://github.com/goodtft/LCD-show
+Based on: [How to install the LCD driver of Raspberry Pi](https://github.com/goodtft/LCD-show#how-to-install-the-lcd-driver-of-raspberry-pi)
 
 1. SSH into your Pi using PuTTY again. You can copy they command here wih Ctrl + C and paste them with right-click in the SSH windows to your Pi.
 
@@ -55,4 +55,4 @@ Done!
 ## Installing TouchUI
 Based on: https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup#raspberrypi--touchscreen
 
-1. 
+1. ---testing what works best ---
