@@ -14,6 +14,11 @@ Make sure your computer and Pi are connected to the same network / IP range.
 
 ***
 
+# cp: cannot create regular file ‘/usr/share/X11/xorg.conf.d/99-fbturbo.conf’  
+Run `sudo apt-get update && sudo apt-get install xserver-xorg-video-fbturbo` and try step 4 for installing LCD drivers again.
+
+***
+
 # TouchUI Installing Dependencies -failed
 Based on: [OLD - Boot to Browser (OctoPi or Jessie Light)](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/X:-Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light))  
   
