@@ -68,7 +68,7 @@ Done!
 
 ## 3 - Installing TouchUI (or OctoPrint-TFT)
 Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)  
-_If you prefer OctoPrint-TFT over TouchUI, it's no longer maintained. 
+_If you prefer OctoPrint-TFT over TouchUI, it's no longer maintained.  
 Try the new fork [OctoScreen](https://github.com/Z-Bolt/OctoScreen) instead!_  
 _This guide is for TouchUI only so far, I might add OctoScreen in the future._  
 
