@@ -45,7 +45,7 @@ Based on: [How to install the LCD driver of Raspberry Pi](https://github.com/goo
 
 2. Download the repository using `git clone https://github.com/goodtft/LCD-show.git`
 
-3. Change permission using `chmod -R 755 LCD-show` and change to the directory `cd LCD-show/`
+3. Change permission using `sudo chmod -R 755 LCD-show` and change to the directory `cd LCD-show/`
 
 **The next command depends on the display you are using with your Pi.**  
 Check the different options [here](https://github.com/goodtft/LCD-show#3step3-according-to-your-lcds-type-excute-the-corresponding-driver)!  
@@ -68,7 +68,7 @@ Done!
 
 ## 3 - Installing TouchUI (or OctoPrint-TFT)
 Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)  
-_If you prefer OctoPrint-TFT over TouchUI, you can check it out [here](https://github.com/darksid3r/OctoPrint-TFT). I havn't tried it so far, sorry!_  
+_If you prefer OctoPrint-TFT over TouchUI, it's no longer maintained. Try the new fork [OctoScreen](https://github.com/Z-Bolt/OctoScreen) instead!_  
 _This guide is for TouchUI only so far, I might add TFT in the future._  
 
 1. Install the TouchUI Plugin within OctoPrint from the Plugins Manager.  
