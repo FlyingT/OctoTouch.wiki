@@ -66,25 +66,16 @@ Done!
 
 ***
 
-## 3 - Installing TouchUI (or OctoPrint-TFT)
-Based on: [Setup: Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser)  
-_If you prefer OctoPrint-TFT over TouchUI, it's no longer maintained.  
-Try the new fork [OctoScreen](https://github.com/Z-Bolt/OctoScreen) instead!_  
-_This guide is for TouchUI only so far, I might add OctoScreen in the future._  
+## 3 - Installing OctoDash
+Based on: [OD Installation](https://github.com/UnchartedBull/OctoDash#installation)   
 
-1. Install the TouchUI Plugin within OctoPrint from the Plugins Manager.  
-Click on the Settings Icon in the upper right corner and scroll down to OctoPrint > Plugin Manager > Get More ..  
-... from URL: `https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/master.zip`
+1. Open SSH once again and connect to your Raspberry
   
-2. Get the TouchUI boot files + install scripts:  
-`git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/`  
+2. Run the install-script:  
+`bash <(wget -qO- https://github.com/UnchartedBull/OctoDash/raw/master/scripts/install.sh)`  
   
-3. Run the install helper:  
-`sudo ~/TouchUI-autostart/helpers/install`  
-  
-If you get this error "Installing dependencies" see [TouchUI Installing Dependencies -failed](https://github.com/FlyingT/OctoTouch/wiki/Troubleshooting#touchui-installing-dependencies--failed)
-
-Everything should work now!
+Thats it!
+Having issues during the installation? Please have a look at the [OD Troubleshooting Guide](https://github.com/UnchartedBull/OctoDash/wiki/Troubleshooting) first.
 
 ***
 
